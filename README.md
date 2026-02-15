@@ -22,56 +22,6 @@ This repository supports experiments on:
 
 ---
 
-## Setup Instructions (macOS / Homebrew)
-
-### 1. Clone the Repository
-
-```bash
-git clone <repo-url>
-cd <repo-name>
-```
-
----
-
-### 2. Install Python 3.9
-
-```bash
-brew install python@3.9
-```
-
-Verify:
-
-```bash
-python3.9 --version
-```
-
----
-
-### 3. Create and Activate Virtual Environment
-
-```bash
-python3.9 -m venv cfn_env
-source cfn_env/bin/activate
-```
-
----
-
-### 4. Upgrade Build Tools
-
-```bash
-python -m pip install -U pip setuptools wheel
-```
-
----
-
-### 5. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
 ## Setup Instructions (Linux / Ubuntu)
 
 Some dependencies may be required for MuJoCo and dm-control:
@@ -104,14 +54,6 @@ pip install "gym[atari,mujoco]==0.23.1"
 pip install --no-deps --ignore-requires-python \
 git+https://github.com/camall3n/visgrid@6f7f3a6373e478dbc64e27a692d75f499e5870e0
 ```
-
----
-
-## GPU Support (Optional)
-
-To enable CUDA support for JAX, follow the official instructions:
-
-[https://github.com/google/jax#instructions](https://github.com/google/jax#instructions)
 
 ---
 

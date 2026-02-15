@@ -48,11 +48,11 @@ tf.train.RMSPropOptimizer.epsilon = 0.0001
 create_exploration_runner.env_type = 'gridworld'
 GridWorldEnv.random_goal = False
 GridWorldEnv.randomize_starts = False
-GridWorldEnv.size = 42
+GridWorldEnv.size = 12
 
-ExplorationRunner.num_iterations = 250
-ExplorationRunner.training_steps = 1000  # agent steps
-ExplorationRunner.evaluation_steps = 1000  # agent steps
+ExplorationRunner.num_iterations = 50
+ExplorationRunner.training_steps = 500  # agent steps
+ExplorationRunner.evaluation_steps = 200  # agent steps
 ExplorationRunner.max_steps_per_episode = 150  # agent steps
 ExplorationRunner.checkpoint_every = -1
 
